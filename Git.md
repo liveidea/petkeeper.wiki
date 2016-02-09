@@ -4,9 +4,9 @@ Hello, buddy. Would be great to have some structured **git workflow**, so I sugg
 --------------------------------------------------------
 **If feature?**
 
-`git checkout master (if you are not on master)`
-`git pull`
-`git checkout -b features/*short name of new the feature*`
+`git checkout master (if you are not on master)`  
+`git pull`  
+`git checkout -b features/*short name of new the feature*`  
 
 2.
 --------------------------------------------------------
