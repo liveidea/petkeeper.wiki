@@ -12,9 +12,9 @@ Hello, buddy. Would be great to have some structured **git workflow**, so I sugg
 --------------------------------------------------------
 **If fix?**
 
-git checkout master (if you are not on master)  
-git pull  
-git checkout -b fixes/*short name of the fix*  
+`git checkout master (if you are not on master)`  
+`git pull`  
+`git checkout -b fixes/*short name of the fix*`  
 
 3. 
 --------------------------------------------------------
