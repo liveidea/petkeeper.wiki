@@ -1,4 +1,5 @@
-Hello, buddy. Would be great to have some structured **git workflow**, so I suggest next:
+Hello, buddy.  
+Would be great to have some structured **git workflow**, so I suggest next:
 
 1. 
 --------------------------------------------------------
